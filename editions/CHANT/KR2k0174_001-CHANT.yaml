@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2k0174/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 潯陽記潯陽城東門通常有蛟為百姓害董奉疏一符投水中少日見一蛟死浮出廬山西南有康王谷又有北嶺
+  hash: sha256:ab364ffc947d23a6bc226ba4554d7f9feca85a1ca917498b628aa2b120b6adc3
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2k0174_CHANT_001-1a.1-h}
+metadata:
+  title: 潯陽記
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2k0174.xml
+hash: sha256:6e5e592dc28a6cdf1cc61bd78b13b19525dbc556921c5a92d39ed3a4d6ff86d0
